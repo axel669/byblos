@@ -1,4 +1,4 @@
 # Byblos
 
-[Home](./index.md)
-[Custom Sidebar](./custom-sidebar.md)
+[Home](#/index.md)
+[Custom Sidebar](#/custom-sidebar.md)
